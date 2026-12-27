@@ -62,3 +62,4 @@ Pick one layout habit from day one: save your default arrangement as a named lay
 Rectangle Pro Mac is a product of Rectangle. Windows 10 and Windows 11 are trademarks of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by Rectangle or Microsoft.
 
 <!-- m:d1bf43f8c0 -->
+
